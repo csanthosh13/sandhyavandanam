@@ -1,0 +1,365 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1E2CD52E0D3F74293FCFE0CA /* UserSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 313FACF2518BD3BD8B4BFD10 /* UserSettings.swift */; };
+		352C8C2DCCFEC7BC30CA9324 /* RitualGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21BF4987122A5F5DCB7A9360 /* RitualGuideView.swift */; };
+		364E5D2B1A4DB991A0AE2F94 /* SankalpamView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2495C717C2C06BCE6FA10E33 /* SankalpamView.swift */; };
+		89303BC122D2EBD8178E0571 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04AE5E21A5E1E3DF146405CC /* DashboardView.swift */; };
+		9A29169F4E18D95D790BC80B /* SandhyavandanamApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2635678ADFF5C42D1F545B3 /* SandhyavandanamApp.swift */; };
+		9FC9CFC50B114E709ABE45D7 /* ProfileSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A99B037E55B219D4662EC36 /* ProfileSetupView.swift */; };
+		B909B4A49F93CC43C787B2EA /* SandhyaData.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCF7779E2DBA457C4495DD19 /* SandhyaData.swift */; };
+		BA812393E14FB0838C4E3DAC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C9FE98E82537B6304E4176C0 /* Assets.xcassets */; };
+		C768BF059CCCA1EED144AC03 /* RitualStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842B2BDE6B93092189B3F998 /* RitualStep.swift */; };
+		E9885D3840F8D330E529798E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DF6FDDB6CF9E16CE51EF9F1 /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		04AE5E21A5E1E3DF146405CC /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		21BF4987122A5F5DCB7A9360 /* RitualGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RitualGuideView.swift; sourceTree = "<group>"; };
+		2495C717C2C06BCE6FA10E33 /* SankalpamView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SankalpamView.swift; sourceTree = "<group>"; };
+		313FACF2518BD3BD8B4BFD10 /* UserSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSettings.swift; sourceTree = "<group>"; };
+		4DF6FDDB6CF9E16CE51EF9F1 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		5A99B037E55B219D4662EC36 /* ProfileSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSetupView.swift; sourceTree = "<group>"; };
+		842B2BDE6B93092189B3F998 /* RitualStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RitualStep.swift; sourceTree = "<group>"; };
+		99B9C43FFFA6EB8B1ED240C6 /* Sandhyavandanam.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Sandhyavandanam.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9FE98E82537B6304E4176C0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D2635678ADFF5C42D1F545B3 /* SandhyavandanamApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandhyavandanamApp.swift; sourceTree = "<group>"; };
+		DCF7779E2DBA457C4495DD19 /* SandhyaData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandhyaData.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		035A04D90A389F648A932D1F = {
+			isa = PBXGroup;
+			children = (
+				A54D363DA363BFD27853CE87 /* Sandhyavandanam */,
+				2CA1CAB04FB0B53FA92A25FA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		09BB9BE7EFBD1E073EF9BBF8 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				4DF6FDDB6CF9E16CE51EF9F1 /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		2CA1CAB04FB0B53FA92A25FA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				99B9C43FFFA6EB8B1ED240C6 /* Sandhyavandanam.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7312BD3FA74C3411D9D2D1EE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				842B2BDE6B93092189B3F998 /* RitualStep.swift */,
+				DCF7779E2DBA457C4495DD19 /* SandhyaData.swift */,
+				313FACF2518BD3BD8B4BFD10 /* UserSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		95B40F8FDFB1FEA70CD93FD7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				04AE5E21A5E1E3DF146405CC /* DashboardView.swift */,
+				5A99B037E55B219D4662EC36 /* ProfileSetupView.swift */,
+				21BF4987122A5F5DCB7A9360 /* RitualGuideView.swift */,
+				2495C717C2C06BCE6FA10E33 /* SankalpamView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A54D363DA363BFD27853CE87 /* Sandhyavandanam */ = {
+			isa = PBXGroup;
+			children = (
+				C9FE98E82537B6304E4176C0 /* Assets.xcassets */,
+				D2635678ADFF5C42D1F545B3 /* SandhyavandanamApp.swift */,
+				7312BD3FA74C3411D9D2D1EE /* Models */,
+				09BB9BE7EFBD1E073EF9BBF8 /* Theme */,
+				95B40F8FDFB1FEA70CD93FD7 /* Views */,
+			);
+			path = Sandhyavandanam;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5705B4CB7B02689DE0DE8644 /* Sandhyavandanam */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFEBE60CEE58AF7C09363958 /* Build configuration list for PBXNativeTarget "Sandhyavandanam" */;
+			buildPhases = (
+				82BDC2320EF86BBF95E9D221 /* Sources */,
+				C4FE46F9F07EC48125EA09AF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Sandhyavandanam;
+			packageProductDependencies = (
+			);
+			productName = Sandhyavandanam;
+			productReference = 99B9C43FFFA6EB8B1ED240C6 /* Sandhyavandanam.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		30D8D5871C2FE6849CA05F13 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 8C78FD980E978D5FCF75B260 /* Build configuration list for PBXProject "Sandhyavandanam" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 035A04D90A389F648A932D1F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2CA1CAB04FB0B53FA92A25FA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5705B4CB7B02689DE0DE8644 /* Sandhyavandanam */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C4FE46F9F07EC48125EA09AF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA812393E14FB0838C4E3DAC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		82BDC2320EF86BBF95E9D221 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89303BC122D2EBD8178E0571 /* DashboardView.swift in Sources */,
+				9FC9CFC50B114E709ABE45D7 /* ProfileSetupView.swift in Sources */,
+				352C8C2DCCFEC7BC30CA9324 /* RitualGuideView.swift in Sources */,
+				C768BF059CCCA1EED144AC03 /* RitualStep.swift in Sources */,
+				B909B4A49F93CC43C787B2EA /* SandhyaData.swift in Sources */,
+				9A29169F4E18D95D790BC80B /* SandhyavandanamApp.swift in Sources */,
+				364E5D2B1A4DB991A0AE2F94 /* SankalpamView.swift in Sources */,
+				E9885D3840F8D330E529798E /* Theme.swift in Sources */,
+				1E2CD52E0D3F74293FCFE0CA /* UserSettings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0C584A77475EDB21F5980948 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9983294E83100C22D8D1091A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_ASSET_PATHS = "\"Sandhyavandanam/Assets.xcassets\"";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.santhosh.sandhyavandanam;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AB38205DF73A426DA0AD0C1F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F7FE07E81C31A460B89D22F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_ASSET_PATHS = "\"Sandhyavandanam/Assets.xcassets\"";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.santhosh.sandhyavandanam;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8C78FD980E978D5FCF75B260 /* Build configuration list for PBXProject "Sandhyavandanam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C584A77475EDB21F5980948 /* Debug */,
+				AB38205DF73A426DA0AD0C1F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CFEBE60CEE58AF7C09363958 /* Build configuration list for PBXNativeTarget "Sandhyavandanam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9983294E83100C22D8D1091A /* Debug */,
+				F7FE07E81C31A460B89D22F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 30D8D5871C2FE6849CA05F13 /* Project object */;
+}
